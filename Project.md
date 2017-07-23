@@ -4,7 +4,7 @@ Everyone knows that regular exercise is vital to overall health. Not everyone kn
 
 My idea to combat this is to create a site where people can share workouts they've done. They can create a workout with different goals in mind, such as weight loss, strength training, endurance, aesthetic, etc. They can make it known that their workout is good for an overweight person whose trying to lose weight for the first time, or that the workout is better for someone who used to be athletic when they were younger, but have't kept it up in recent years. Along with these workouts, there would be an ability to track your progress, both while you're working out and through the weeks. Groups can also use this to track their workouts for a class, or for a personal trainer to keep track of their clients.
 
-For exercises, the wger Workout Manager has an API that lists tons of exercises. The workout maker would be an organized wrapper for the API.
+For exercises, the [wger Workout Manager](https://www.programmableweb.com/api/wger-workout-manager) has an API that lists tons of exercises. The workout maker would be an organized wrapper for the API.
 
 ### Domain Objects ###
 
